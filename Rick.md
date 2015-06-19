@@ -1,1 +1,1 @@
-> Rick’s functionality is largely to be determined. Pages will be added as features are completed, with supplementary information to the main Readme.
+Rick’s functionality is largely to be determined. Pages will be added as features are completed, with supplementary information to the main Readme.
